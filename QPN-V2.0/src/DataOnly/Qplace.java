@@ -2,6 +2,7 @@ package DataOnly;
 
 import java.io.Serializable;
 
+import DataObjects.DataQplace;
 import Enumerations.QplacePrintSetting;
 
 public class Qplace implements Cloneable, Serializable {
@@ -18,7 +19,7 @@ public class Qplace implements Cloneable, Serializable {
 
 	public Qplace(Psivector Psi, QplacePrintSetting PrintingSetting) {
 		this.Psi = Psi;
-		this.PrintingSetting = PrintingSetting;
+		this.PrintingSetting = PrintingSetting.PsiOnly;
 	}
 
 	public Qplace(Vvector V, QplacePrintSetting PrintingSetting) {
@@ -32,6 +33,16 @@ public class Qplace implements Cloneable, Serializable {
 		this.Psi = Psi;
 		this.PrintingSetting = PrintingSetting;
 	}
+	
+	public Qplace(Float f) {
+		FuzzyVector v = new FuzzyVector(f);
+		DataQplace q = new DataQplace();
+		q.SetValue( v.GenerateQPlaceToken(v.Values));
+		this.Psi=q.Value.Psi;
+		this.PrintingSetting= QplacePrintSetting.PsiOnly;
+	}
+	
+	public Qplace() {}
 	
 	public String toString() {
 		switch (PrintingSetting) {
