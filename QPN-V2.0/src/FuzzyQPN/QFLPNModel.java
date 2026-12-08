@@ -72,17 +72,18 @@ public class QFLPNModel {
 //						new ComplexValue(0.0f, 0.0f), new ComplexValue(0.0f, 0.0f)),QplacePrintSetting.PsiOnly);
 //		pn.PlaceList.add(p3);
 		
-		DataQplace p1 = new DataQplace();
+		DataQplace p1 = new DataQplace(); //eb
 		p1.SetName("p1");
 		p1.SetValue(new Qplace(1.1f));
+		
 		pn.PlaceList.add(p1);
 		
-		DataQplace p2 = new DataQplace();
+		DataQplace p2 = new DataQplace(); //Pp
 		p2.SetName("p2");
 		p2.SetValue(new Qplace(1.1f));
 		pn.PlaceList.add(p2);
 		
-		DataQplace p3 = new DataQplace();
+		DataQplace p3 = new DataQplace(); // Pl 
 		p3.SetName("p3");
 		p3.SetValue(new Qplace(1.1f));
 		pn.PlaceList.add(p3);

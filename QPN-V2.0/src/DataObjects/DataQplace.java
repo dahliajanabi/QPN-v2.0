@@ -58,10 +58,15 @@ public class DataQplace implements Interfaces.PetriObject, Cloneable, Serializab
 	public PetriObject clone() throws CloneNotSupportedException {
 		DataQplace result = new DataQplace();
 		result.SetName(name);
-
-		Qplace cv = new Qplace(Value.Psi, Value.V, Value.PrintingSetting);
-		result.SetValue(cv);
-		return result;
+//		if (Value == null) {
+//			Qplace cv = new Qplace();
+//			result.SetValue(cv);
+//			return result;
+//		} else {
+			Qplace cv = new Qplace(Value.Psi, Value.V, Value.PrintingSetting);
+			result.SetValue(cv);
+			return result;
+//		}
 		// return (DataComplexVector) super.clone();
 	}
 

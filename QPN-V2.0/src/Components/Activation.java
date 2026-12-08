@@ -423,7 +423,7 @@ public class Activation implements Serializable {
 			resD.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
-
+			resD.isUnfuzzify=true;
 //			double theValue = ((m1 * 1) + (m2 * 2) + (m3 * 3) + (m4 * 4));
 //			double theValue_2 = ((m1_2 * 1) + (m2_2 * 2) + (m3_2 * 3) + (m4_2 * 4));
 
@@ -451,7 +451,8 @@ public class Activation implements Serializable {
 					index++;
 				}
 			}
-
+//			resD.UnfuzzifiedValue = ((resD.Psi.ComplexArray.get(0).Real * 1) + (resD.Psi.ComplexArray.get(1).Real * 2) + 
+//					(resD.Psi.ComplexArray.get(2).Real * 3) + (resD.Psi.ComplexArray.get(3).Real * 4));
 			result.SetName(OutputPlaceNames.get(0));
 			result.SetValue(resD);
 
@@ -465,7 +466,7 @@ public class Activation implements Serializable {
 			resD1.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD1.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD1.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
-
+			resD1.isUnfuzzify= true;
 			//double theValue = ((m1 * 1) + (m2 * 2) + (m3 * 3) + (m4 * 4));
 			int index = 0;
 			for (int i = 0; i < Ms_1.size(); i++) {
@@ -491,8 +492,10 @@ public class Activation implements Serializable {
 					index++;
 				}
 			}
-
+//			resD1.UnfuzzifiedValue = ((resD1.Psi.ComplexArray.get(0).Real * 1) + (resD1.Psi.ComplexArray.get(1).Real * 2) + 
+//					(resD1.Psi.ComplexArray.get(2).Real * 3) + (resD1.Psi.ComplexArray.get(3).Real * 4));
 			result1.SetName(OutputPlaceNames.get(0));
+			
 			result1.SetValue(resD1);
 
 			util.SetToListByName(OutputPlaceNames.get(0), Parent.Parent.PlaceList, result1);
@@ -527,6 +530,8 @@ public class Activation implements Serializable {
 					index++;
 				}
 			}
+//			resD2.UnfuzzifiedValue = ((resD2.Psi.ComplexArray.get(0).Real * 1) + (resD2.Psi.ComplexArray.get(1).Real * 2) + 
+//					(resD2.Psi.ComplexArray.get(2).Real * 3) + (resD2.Psi.ComplexArray.get(3).Real * 4));
 			result2.SetName(OutputPlaceNames.get(1));
 			result2.SetValue(resD2);
 
@@ -599,6 +604,7 @@ public class Activation implements Serializable {
 			resD.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
+			resD.isUnfuzzify= true;
 
 //			double theValue = ((m1 * 1) + (m2 * 2) + (m3 * 3) + (m4 * 4));
 //			if (m1 > 0)// A1
@@ -691,7 +697,8 @@ public class Activation implements Serializable {
 					}
 					index++;
 				}
-
+//			resD.UnfuzzifiedValue = ((resD.Psi.ComplexArray.get(0).Real * 1) + (resD.Psi.ComplexArray.get(1).Real * 2) + 
+//					(resD.Psi.ComplexArray.get(2).Real * 3) + (resD.Psi.ComplexArray.get(3).Real * 4));
 			result.SetName(OutputPlaceNames.get(0));
 			result.SetValue(resD);
 
@@ -705,6 +712,7 @@ public class Activation implements Serializable {
 			resD1.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD1.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD1.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
+			resD1.isUnfuzzify= true;
 
 //			double theValue = ((m1 * 1) + (m2 * 2) + (m3 * 3) + (m4 * 4));
 //			if (m1 > 0)// A1
@@ -798,7 +806,8 @@ public class Activation implements Serializable {
 					}
 					index++;
 				}
-
+//			resD1.UnfuzzifiedValue = ((resD1.Psi.ComplexArray.get(0).Real * 1) + (resD1.Psi.ComplexArray.get(1).Real * 2) + 
+//					(resD1.Psi.ComplexArray.get(2).Real * 3) + (resD1.Psi.ComplexArray.get(3).Real * 4));
 			result1.SetName(OutputPlaceNames.get(0));
 			result1.SetValue(resD1);
 
@@ -810,6 +819,7 @@ public class Activation implements Serializable {
 			resD2.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD2.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
 			resD2.Psi.ComplexArray.add(new ComplexValue(0.0f, 0.0f));
+			resD2.isUnfuzzify= true;
 
 //			if (m1 > 0)// A1
 //			{
@@ -902,7 +912,8 @@ public class Activation implements Serializable {
 					}
 					index2++;
 				}
-
+//			resD2.UnfuzzifiedValue = ((resD2.Psi.ComplexArray.get(0).Real * 1) + (resD2.Psi.ComplexArray.get(1).Real * 2) + 
+//					(resD2.Psi.ComplexArray.get(2).Real * 3) + (resD2.Psi.ComplexArray.get(3).Real * 4));
 			result2.SetName(OutputPlaceNames.get(1));
 			result2.SetValue(resD2);
 
